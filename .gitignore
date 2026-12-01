@@ -14,3 +14,18 @@ CLAUDE.md
 .claude/
 .agents/
 skills-lock.json
+
+# never commit credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+*.token
+.netrc
+.npmrc
