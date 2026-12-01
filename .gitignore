@@ -1,0 +1,16 @@
+# dependencies & local output
+node_modules/
+temporary screenshots/
+.DS_Store
+
+# design reference of another site (not ours to publish)
+www.socialandcocktail.co.uk_.png
+
+# old Private Pour brand files
+brand_assets/
+
+# local Claude / agent tooling
+CLAUDE.md
+.claude/
+.agents/
+skills-lock.json

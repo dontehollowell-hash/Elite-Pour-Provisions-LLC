@@ -1,0 +1,40 @@
+{
+  "model": "nano_banana_2",
+  "style": "Candid editorial event photography, realistic, shot on 35mm, shallow depth of field, warm amber and candlelight tones with soft natural fill, rich true-to-life skin tones that flatter deep and medium complexions, elegant and joyful mood. No text, no logos, no watermarks, no signage.",
+  "cocktailStyle": "Studio product photograph of a single cocktail centered on a plain warm cream (#FAF3E6) seamless background, soft diffused side light, subtle shadow, crisp glassware, realistic condensation, vertical composition with space above and below. No people, no hands, no text, no logos.",
+  "items": [
+    { "id": "hero", "aspect": "16:9", "prompt": "Wide shot along an upscale mobile bar at an evening private event, a Black male bartender in a black apron pouring a cocktail from a shaker into a coupe glass, a softly blurred diverse crowd of guests in the background, warm backlight and string lights, dark moody tones, left third of the frame darker for headline text." },
+
+    { "id": "event-wedding", "aspect": "16:9", "prompt": "Elegant wedding reception: a Black female bartender in a black vest serving champagne cocktails to a smiling Black bride and groom, diverse wedding guests around them, white florals and candles." },
+    { "id": "event-birthday", "aspect": "16:9", "prompt": "Lively birthday party at home: a diverse group of friends (Black, Latina, South Asian and white guests in their 30s) raising cocktail glasses in a toast, gold balloons softly blurred behind them." },
+    { "id": "event-corporate", "aspect": "16:9", "prompt": "Corporate evening reception in a modern loft venue: a Black male bartender serving cocktails across a sleek bar to diverse professionals in business attire, glass windows with city lights behind." },
+    { "id": "event-house-party", "aspect": "16:9", "prompt": "Stylish home bar set up on a kitchen island for a house party, a Black female bartender garnishing a drink while a relaxed diverse group of guests laughs nearby, warm cozy lighting." },
+    { "id": "event-engagement", "aspect": "16:9", "prompt": "Engagement party: a happy couple (a Black woman and a Latino man) clinking champagne flutes surrounded by cheering diverse friends, soft golden hour light through windows." },
+    { "id": "event-anniversary", "aspect": "16:9", "prompt": "Intimate anniversary dinner: an older Black couple in their 60s smiling at each other holding cocktails at a candlelit table, a bartender softly blurred in the background." },
+    { "id": "event-holiday", "aspect": "16:9", "prompt": "Festive holiday party: diverse guests in winter party attire holding cranberry and rosemary cocktails, twinkling lights and evergreen garland softly blurred, a Black bartender in the background." },
+    { "id": "event-garden", "aspect": "16:9", "prompt": "Outdoor garden party: a wooden mobile bar on a lawn under trees and bistro lights, a Black male bartender pouring spritzes for diverse guests in summer outfits, late afternoon sun." },
+    { "id": "event-shower", "aspect": "16:9", "prompt": "Baby shower brunch: a glowing pregnant Black woman holding a colorful mocktail, laughing with a diverse group of women friends, pastel flowers, bright airy daylight." },
+
+    { "id": "about-bartender", "aspect": "1:1", "prompt": "Portrait of a confident Black female bartender in a black apron mid-shake with a cocktail shaker behind a mobile bar, smiling toward guests, bottles and citrus garnishes on the bar, warm moody light." },
+
+    { "id": "service-classic", "aspect": "3:4", "prompt": "Classic beer, wine and spirits bar: a Black male bartender pouring red wine into a glass, beer bottles in an ice tub and wine bottles lined up on the bar, guests softly blurred behind." },
+    { "id": "service-cocktail", "aspect": "3:4", "prompt": "Close-up of a bartender's hands with deep brown skin garnishing two signature cocktails with citrus peel and fresh herbs on a polished bar, guests blurred behind." },
+    { "id": "service-open-bar", "aspect": "3:4", "prompt": "Full open bar at a busy evening event, two bartenders (a Black woman and a Black man) working side by side serving a line of diverse smiling guests, rows of bottles and glassware." },
+    { "id": "service-corporate", "aspect": "3:4", "prompt": "Drinks service at an office reception: a Black bartender handing a cocktail to a smiling Asian woman in business attire, colleagues of varied backgrounds chatting behind, modern office lounge." },
+
+    { "id": "cocktail-old-fashioned", "aspect": "2:3", "cocktail": true, "prompt": "An Old Fashioned in a heavy rocks glass with one large clear ice cube and an orange peel twist." },
+    { "id": "cocktail-gold-rush", "aspect": "2:3", "cocktail": true, "prompt": "A Gold Rush cocktail (bourbon, honey, lemon) in a rocks glass over ice with a lemon wheel, golden amber color." },
+    { "id": "cocktail-french-75", "aspect": "2:3", "cocktail": true, "prompt": "A French 75 in a tall champagne flute with fine bubbles and a long lemon twist." },
+    { "id": "cocktail-espresso-martini", "aspect": "2:3", "cocktail": true, "prompt": "An Espresso Martini in a coupe glass with a creamy foam top and three coffee beans." },
+    { "id": "cocktail-paloma", "aspect": "2:3", "cocktail": true, "prompt": "A Paloma in a tall highball glass with a salted rim, pink grapefruit soda, ice and a grapefruit wedge." },
+    { "id": "cocktail-lavender-gin-fizz", "aspect": "2:3", "cocktail": true, "prompt": "A Lavender Gin Fizz in a tall glass, pale lavender color with a white foamy top and a sprig of dried lavender." },
+    { "id": "cocktail-margarita", "aspect": "2:3", "cocktail": true, "prompt": "A classic Margarita in a coupe glass with a salted rim and a lime wheel." },
+    { "id": "cocktail-garden-spritz", "aspect": "2:3", "cocktail": true, "prompt": "A zero-proof Garden Spritz in a large wine glass with ice, cucumber ribbons, mint and a sparkling pale green color." },
+
+    { "id": "step-planning", "aspect": "3:2", "prompt": "A Black female event bartender sitting at a cafe table with a smiling Latina host, reviewing a printed drinks menu together with a laptop and coffee, bright friendly daylight." },
+    { "id": "step-prep", "aspect": "3:2", "prompt": "A Black male bartender preparing garnishes behind a bar before an event: slicing limes on a cutting board, bowls of citrus wheels, mint and berries, neat bar tools laid out." },
+    { "id": "step-service", "aspect": "3:2", "prompt": "Evening event service: a bartender pouring a cocktail from a shaker into a glass in motion, diverse guests smiling and reaching for drinks, warm string lights." },
+
+    { "id": "venue-bar", "aspect": "1:1", "prompt": "An elegant mobile bar set up at a venue before guests arrive: a wood and brass bar cart with backlit bottles, glassware and floral arrangements, in a stylish event hall with warm lighting, a Black bartender in a black apron standing ready behind it." }
+  ]
+}
