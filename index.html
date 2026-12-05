@@ -199,13 +199,22 @@
     <source src="assets/video/hero.mp4" type="video/mp4">
   </video>
   <script>
-    // Respect reduced-motion: show the poster frame instead of playing.
+    // Always autoplay (muted, so browsers allow it). If a browser still blocks it
+    // (e.g. Safari's auto-play setting or Low Power Mode), start on the first interaction.
     (function () {
       var v = document.getElementById('hero-video');
-      var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-      function apply() { if (mq.matches) { v.removeAttribute('autoplay'); v.pause(); } else { v.play().catch(function () {}); } }
-      apply();
-      mq.addEventListener('change', apply);
+      var events = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'wheel'];
+      v.muted = true;
+      function kick() {
+        if (!v.paused) return;
+        var p = v.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+      function onInteract() { kick(); if (!v.paused) events.forEach(function (e) { window.removeEventListener(e, onInteract); }); }
+      events.forEach(function (e) { window.addEventListener(e, onInteract, { passive: true }); });
+      v.addEventListener('canplay', kick);
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) kick(); });
+      kick();
     })();
   </script>
   <div class="absolute inset-0 -z-10 bg-black/55"></div>
